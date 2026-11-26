@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-I am an Associate Professor at Tianjin University. Before joining Tianjin University, I was a PostDoc Fellow at Nanyang Technological University (NTU), working with Prof. [Boyang Li](https://boyangli.org/). I received my PhD from Renmin University of China, advised by Prof. [Qin Jin](https://www.jin-qin.com/). 
+I am an Assistant Professor at Tianjin University. Before joining Tianjin University, I was a PostDoc Fellow at Nanyang Technological University (NTU), working with Prof. [Boyang Li](https://boyangli.org/). I received my PhD from Renmin University of China, advised by Prof. [Qin Jin](https://www.jin-qin.com/). 
 My research focuses on Vision and Language, involving cross-modal generation, video understanding, and automatic evaluation. Currently, I am exploring long-context multimodal understanding and intention understanding.
 
 
@@ -137,9 +137,6 @@ Xueyan Wang, **Dingyi Yang** (Equal Contribution), Qin Jin
 
 - [An experimental study of text representation methods for cross-site purchase preference prediction using the social text data](https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-017-1763-6). Ting Bai, Hong-Jian Dou, Wayne Xin Zhao, **Dingyi Yang**, Ji-Rong Wen. Journal of Computer Science and Technology, 32(4): 828-842, 2017.
 
-# 🔧 Projects
-- [**Map Visualization Toolkit**](https://vis.pku.edu.cn/map_toolkit/): A comprehensive toolkit for map data processing, visualization, and interaction. Role: Creator and sole developer.
-- [**COVID-19 Visualization and Visual Analytics**](https://vis.pku.edu.cn/ncov/home_en.html): A series of data visualization projects, helping people to understand the epidemic. Role: Main developer, design and set up the map visualization websites.
 
 # 🎖 Honors and Awards
 - *2024.09* National Scholarship (Top 0.2% in China)
@@ -149,7 +146,8 @@ Xueyan Wang, **Dingyi Yang** (Equal Contribution), Qin Jin
 - *2016.09* The First Prize Scholarship.
 
 # 📖 Educations
-- *2021.09 - 2024.10 (now)*, Renmin University of China. Supervisor: Prof. [Qin Jin](https://www.jin-qin.com/). 
+- *2025.07 - 2026.08*, Nanyang Technological University. Supervisor: Prof. [Boyang Li](https://boyangli.org/). 
+- *2021.09 - 2025.06*, Renmin University of China. Supervisor: Prof. [Qin Jin](https://www.jin-qin.com/). 
 - *2018.09 - 2021.06*, Peking University. Supervisor: Prof. [Xiaoru Yuan](https://scholar.google.com/citations?user=mJJVqRYAAAAJ). 
 - *2014.09 - 2018.06*, Renmin University of China. Advisor: Prof. [Yongcai Wang](https://yongcaiwang.github.io/index_en.html) and Prof. [Xin Zhao](https://scholar.google.com/citations?user=JNhNacoAAAAJ&hl=en).
 
