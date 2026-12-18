@@ -26,6 +26,7 @@ My research focuses on Vision and Language, involving cross-modal generation, vi
 长期招生，欢迎对多模态理解与生成、自然语言处理、认知理解等相关领域感兴趣的同学通过 [dingyi_yang@tju.edu.cn](mailto:dingyi_yang@tju.edu.cn) 与我联系！
 
 # 🔥 News
+- *2026.12*: One paper is accepted by ICLR 2027.
 - *2026.08*: One paper is accepted by EMNLP 2026 Findings.
 - *2026.07*: One paper is accepted by ACM MM 2026.
 - *2026.04*: Two papers are accepted by ACL 2026 (1 Main, 1 Findings).
