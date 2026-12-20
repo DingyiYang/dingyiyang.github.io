@@ -1,33 +1,62 @@
----
-layout: compress
----
-
+{% assign lang = page.lang | default: "en" %}
+{% assign nav = site.data.navigation %}
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{% if lang == 'zh' %}zh-CN{% else %}en{% endif %}">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
-
   <body>
-
-    {% include browser-upgrade.html %}
     {% include masthead.html %}
-
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
-      </article>
-    </div>
-
+    <main id="about-me" class="container">
+      {% include author-profile.html %}
+      <div class="content">
+        <section aria-label="{{ nav['about-me'][lang] }}">
+          {{ content }}
+        </section>
+        <section id="news">
+          <h2>{{ nav.news[lang] }}</h2>
+          {% include news.html %}
+        </section>
+        <section id="publications">
+          <h2>{{ nav.publications[lang] }}</h2>
+          {% include publications.html %}
+        </section>
+        <section id="education">
+          <h2>{{ nav.education[lang] }}</h2>
+          <ul class="timeline">
+            {% for entry in site.data.education %}
+              <li>
+                <span class="date">{{ entry.dates }}</span>
+                <div>
+                  {% if lang == 'zh' %}
+                    <strong>{{ entry.role_zh }}</strong>，<span class="institution">{{ entry.zh }}</span>
+                    <div>{% if forloop.first %}合作导师{% else %}导师{% endif %}　{{ entry.mentors_zh | default: entry.mentors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+                  {% else %}
+                    <strong>{{ entry.role_en }}</strong>, <span class="institution">{{ entry.en }}</span>
+                    <div>{% if forloop.first %}Mentor{% elsif forloop.last %}Advisors{% else %}Advisor{% endif %} &nbsp; {{ entry.mentors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+                  {% endif %}
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+        <section id="experiences">
+          <h2>{{ nav.experiences[lang] }}</h2>
+          <ul class="timeline">
+            {% for entry in site.data.experiences %}
+              <li>
+                <span class="date">{{ entry.dates }}</span>
+                <div>
+                  <strong>{{ entry[lang] }}</strong>
+                  <div><a href="{{ entry.url }}">{{ entry.organization[lang] }}</a>{% if lang == 'zh' %}，中国北京{% else %}, Beijing, China{% endif %}</div>
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      </div>
+    </main>
     {% include scripts.html %}
-
   </body>
 </html>

@@ -1,0 +1,20 @@
+{% for item in site.data.news %}
+  {% if forloop.first %}<ul class="news-list">{% endif %}
+  {% if forloop.index == 5 %}
+    </ul>
+    <details>
+      <summary>
+        <span>{% if lang == 'zh' %}更多动态{% else %}More news{% endif %}</span>
+        <span>{% if lang == 'zh' %}收起动态{% else %}Show less{% endif %}</span>
+      </summary>
+      <ul class="news-list">
+  {% endif %}
+  <li>
+    <time class="date" datetime="{{ item.date }}">{{ item.date | replace: '-', '.' }}</time>
+    {{ item[lang] | markdownify }}
+  </li>
+  {% if forloop.last %}
+      </ul>
+    {% if forloop.index > 4 %}</details>{% endif %}
+  {% endif %}
+{% endfor %}

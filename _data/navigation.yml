@@ -1,28 +1,20 @@
-# main links links
-main:
-  - title: "About Me"
-    url: "/#about-me"
-
-  - title: "招生信息"
-    url: "/#recruitment"
-
-  - title: "News"
-    url: "/#-news"
-
-  - title: "Publications"
-    url: "/#-publications"
-
-  - title: "Projects"
-    url: "/#-projects"
-
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
-
-  - title: "Educations"
-    url: "/#-educations"
-
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
-
-  - title: "Experiences"
-    url: "/#-experiences"
+about-me:
+  en: About
+  zh: 个人简介
+  short: {en: About, zh: 简介}
+news:
+  en: News
+  zh: 最新动态
+  short: {en: News, zh: 动态}
+publications:
+  en: Publications
+  zh: 论文
+  short: {en: Papers, zh: 论文}
+education:
+  en: Education
+  zh: 教育背景
+  short: {en: Education, zh: 教育}
+experiences:
+  en: Experiences
+  zh: 实践经历
+  short: {en: Work, zh: 经历}

@@ -8,7 +8,9 @@
 # Site Settings
 title                    : "Dingyi Yang"
 description              : ""
-repository               : "DingyiYang/acad-homepage.github.io"
+url                      : "https://dingyiyang.github.io"
+baseurl                  : ""
+repository               : "DingyiYang/dingyiyang.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -23,7 +25,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Dingyi Yang"
   avatar           : "images/dingyiyang2.jpg"
-  bio              :  "Assistant Professor at Tianjin University"#"AIM3 Lab"
+  name_zh          : "杨丁一"
+  bio              : "Assistant Professor"
+  bio_zh           : "副研究员，硕士生导师"
+  profile          : "https://sai.tju.edu.cn/info/1351/6671.htm"
   location         : "Tianjin, China"
   employer         :
   pubmed           : 
@@ -37,7 +42,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "DingyiYang"
   google_plus      :
   keybase          :
   instagram        :

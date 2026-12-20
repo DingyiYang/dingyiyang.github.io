@@ -1,0 +1,145 @@
+# Both languages use the original titles and bylines. "equal" counts the leading
+# authors who share first authorship. List the most recent papers first.
+- title: "DiVid: Diagnosing Dimension-Specific Diversity Collapse in Video Generation Models"
+  authors: [Huanran Hu, Zihui Ren, Dingyi Yang, Zhinan Song, Guozheng Wu, Tiezheng Ge, Qin Jin]
+  equal: 3
+  venue: ICLR
+  year: 2027
+  arxiv: "2610.01661"
+  image: DiVid.png
+  width: 1475
+  height: 952
+
+- title: "StoryLens: Preference-Aligned Story Rewriting via Context-Aware Narrative Enrichment"
+  authors: [Hanwen Cui, Yuting Mei, Yuhang Fu, Dingyi Yang, Qin Jin]
+  venue: Findings of EMNLP
+  year: 2026
+  paper: https://aclanthology.org/2026.findings-emnlp.1781/
+  arxiv: "2605.28073"
+  image: StoryLens.png
+  width: 1356
+  height: 1250
+
+- title: "ComedyQA: Revealing Visual, Cultural, and Reasoning Challenges in Video Humor Understanding"
+  authors: [Xueyan Wang, Dingyi Yang, Kaiwen Wei, Qin Jin]
+  equal: 2
+  venue: ACM MM
+  year: 2026
+  paper: https://doi.org/10.1145/3767308.3835173
+  project: https://github.com/wangxueyan666/ComedyQA
+  image: ComedyQA-overview.png
+  width: 2356
+  height: 982
+
+- title: "ChangJuan: A Comprehensive Benchmark for Book-Length Chinese Story Evaluation"
+  authors: [Dingyi Yang, Mingshuo Wang, Qin Jin]
+  equal: 2
+  show_equal: false
+  venue: Findings of ACL
+  year: 2026
+  paper: https://aclanthology.org/2026.findings-acl.2044/
+  project: https://github.com/DingyiYang/ChangJuan
+  image: ChangJuan.png
+  width: 1416
+  height: 498
+
+- title: "HowToNarrate: A General-Domain Benchmark for Synchronized Video Narration with External Knowledge"
+  authors: [Xueyan Wang, Dingyi Yang, Qin Jin]
+  equal: 2
+  venue: ACL
+  year: 2026
+  paper: https://aclanthology.org/2026.acl-long.1815/
+  project: https://github.com/wangxueyan666/HowToNarrate
+  image: HowToNarrate.png
+  width: 810
+  height: 550
+
+- title: "Are LLMs Smarter Than Chimpanzees? An Evaluation on Perspective Taking and Knowledge State Estimation"
+  authors: [Dingyi Yang, Junqi Zhao, Xue Li, Ce Li, Boyang Li]
+  year: 2026
+  arxiv: "2601.12410"
+  code: https://github.com/DingyiYang/HumanStory
+  image: HumanStory.png
+  width: 1548
+  height: 1424
+
+- title: "Time-R1: Post-Training Large Vision Language Model for Temporal Video Grounding"
+  authors: [Ye Wang, Ziheng Wang, Boshen Xu, Yang Du, Kejun Lin, Zihan Xiao, Zihao Yue, Jianzhong Ju, Liang Zhang, Dingyi Yang, Xiangnan Fang, Zewen He, Zhenbo Luo, Wenxuan Wang, Junqi Lin, Jian Luan, Qin Jin]
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7801b29c93b599b8d0c44138596bdeed-Abstract-Conference.html
+  project: https://xuboshen.github.io/Time-R1/
+  code: https://github.com/xiaomi-research/Time-R1
+  image: TimeR1.png
+  width: 1494
+  height: 1472
+
+- title: "What Matters in Evaluating Book-Length Stories? A Systematic Study of Long Story Evaluation"
+  authors: [Dingyi Yang, Qin Jin]
+  venue: ACL
+  year: 2025
+  paper: https://aclanthology.org/2025.acl-long.799/
+  arxiv: "2512.12839"
+  code: https://github.com/DingyiYang/LongStoryEval
+  image: StoryEval.png
+  width: 1136
+  height: 1234
+
+- title: "TimeZero: Temporal Video Grounding with Reasoning-Guided LVLM"
+  authors: [Ye Wang, Boshen Xu, Zihao Yue, Zihan Xiao, Ziheng Wang, Liang Zhang, Dingyi Yang, Wenxuan Wang, Qin Jin]
+  venue: ViSCALE Workshop at CVPR
+  year: 2025
+  arxiv: "2503.13377v1"
+  image: TimeZero.png
+  width: 1576
+  height: 536
+
+- title: "What Makes a Good Story and How Can We Measure It? A Comprehensive Survey of Story Evaluation"
+  authors: [Dingyi Yang, Qin Jin]
+  year: 2024
+  arxiv: "2408.14622"
+  project: https://github.com/DingyiYang/Awesome-Story-Evaluation
+  image: survey.png
+  width: 2013
+  height: 846
+
+- title: "Synchronized Video Storytelling: Generating Video Narrations with Structured Storyline"
+  authors: [Dingyi Yang, Chunru Zhan, Ziheng Wang, Biao Wang, Tiezheng Ge, Bo Zheng, Qin Jin]
+  venue: ACL
+  year: 2024
+  paper: https://aclanthology.org/2024.acl-long.513/
+  arxiv: "2405.14040"
+  code: https://github.com/alibaba/alimama-video-narrator
+  image: synchronized.png
+  width: 4019
+  height: 1737
+
+- title: "Visual Captioning at Will: Describing Images and Videos Guided by a Few Stylized Sentences"
+  authors: [Dingyi Yang, Hongyu Chen, Xinglin Hou, Tiezheng Ge, Yuning Jiang, Qin Jin]
+  venue: ACM MM
+  year: 2023
+  paper: https://doi.org/10.1145/3581783.3612263
+  arxiv: "2307.16399"
+  image: few_shot.png
+  width: 2177
+  height: 2268
+
+- title: "Attractive Storyteller: Stylized Visual Storytelling with Unpaired Text"
+  authors: [Dingyi Yang, Qin Jin]
+  venue: ACL
+  year: 2023
+  paper: https://aclanthology.org/2023.acl-long.619/
+  code: https://github.com/DingyiYang/StyleVSG
+  image: svst.png
+  width: 2580
+  height: 1668
+
+- title: "An Experimental Study of Text Representation Methods for Cross-Site Purchase Preference Prediction Using the Social Text Data"
+  authors: [Ting Bai, Hong-Jian Dou, Wayne Xin Zhao, Ding-Yi Yang, Ji-Rong Wen]
+  type: journal
+  venue: Journal of Computer Science and Technology
+  year: 2017
+  paper: https://doi.org/10.1007/s11390-017-1763-6
+  image: CrossSite.png
+  width: 1564
+  height: 1030

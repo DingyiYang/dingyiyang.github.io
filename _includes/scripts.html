@@ -1,4 +1,42 @@
-<script src="assets/js/main.min.js"></script>
+{% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+<script>
+  // Keep old bookmarks working and switch languages in the current section.
+  const legacy = {
+    '#-news': 'news',
+    '#-publications': 'publications',
+    '#other-publications': 'publications',
+    '#-educations': 'education',
+    '#-experiences': 'experiences'
+  };
 
-{% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}
+  const sections = document.querySelectorAll('main, section[id]');
+  const links = document.querySelectorAll('nav a');
+  const language = document.querySelector('.languages a');
+  const header = document.querySelector('.masthead');
+
+  function updateSection() {
+    let current = 'about-me';
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top <= header.offsetHeight + 64) current = section.id;
+    }
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      current = location.hash === '#education' ? 'education' : 'experiences';
+    }
+    language.hash = current === 'about-me' ? '' : current;
+    for (const link of links) {
+      if (link.hash === '#' + current) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    }
+  }
+  addEventListener('scroll', updateSection, {passive: true});
+  function handleHash() {
+    if (legacy[location.hash]) location.replace('#' + legacy[location.hash]);
+    updateSection();
+  }
+  addEventListener('hashchange', handleHash);
+  addEventListener('resize', updateSection);
+  handleHash();
+</script>
